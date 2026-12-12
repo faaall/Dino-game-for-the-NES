@@ -16,4 +16,4 @@ Ignore the first five steps if you already have a NES emulator.
 
 ## More info on the game:
 -Whatever button you have assigned to the A button of the NES will be the needed key to jump.
--This version of the game doesn't allow you to restart if your game ends, you'll have to drag and drop DINO.NES again in the emulator or go through the file menu again.
+-This version of the game doesn't allow you to restart if your game ends, you'll have to drag and drop DINO.NES in the emulator again or go through the file menu again.
